@@ -4,11 +4,11 @@ A real-time chat app that runs in the terminal, built with Python, WebSockets an
 
 ## Demo
 
-![Chat demo](assets/demo.gif)
+![Chat demo](chat-readme/assets/demo.gif)
 
 ## Screenshot
 
-![Chat window](assets/chat.png)
+![Chat window](chat-readme/assets/chat.png)
 
 ## Features
 
